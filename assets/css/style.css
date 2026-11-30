@@ -13,6 +13,8 @@ body {
 }
 
 header{
+    position: fixed;
+    top: 0;
     background-color: #EDEDED;
     display: flex;
     padding: 0px 20px;
@@ -20,8 +22,8 @@ header{
     justify-content: space-between;
     color: #421C81;
     width: 100%;
-    margin: 0 auto;
     align-items: center;
+    border-bottom: 2px solid #421C81;
     
 
     nav a{
@@ -29,14 +31,14 @@ header{
         color: #421C81;
         font-size: 14px;
         margin: 0 10px;
-        padding: 4px;
+        padding: 8px;
         
     }
     nav a:hover{
     
             background-color: #421C81;
             color: #fff;
-            padding: 4px;
+            padding: 8px;
             border-radius: 8px;
     }
 
@@ -271,16 +273,195 @@ iframe{
     margin-bottom: 20px;
 }
 
-footer{
+footer {
     display: flex;
-    margin: 0;
+    bottom: 0;
+    position: fixed;
+    width: 90%;
+    text-align: center;
     padding: 8px;
     background-color: #421C81;
-    align-items: center;
     justify-content: space-around;
     border-radius: 8px;
-    p{
+
+
+    p {
         color: #fff;
         margin: 0;
+        font-size: 12px;
+    }
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .inicio {
+        max-width: 95%;
+        margin-top: 0;
+        padding: 40px 24px;
+        gap: 24px;
+        align-items: center;
+    }
+
+    #inicio {
+        max-width: 55%;
+        height: auto;
+    }
+
+    #como-funciona {
+        height: auto;
+        padding: 32px 24px;
+        gap: 24px;
+    }
+
+    #recursos {
+        height: auto;
+        padding: 48px 24px;
+    }
+
+    .cards {
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        div {
+            height: auto;
+            min-height: 160px;
+            padding: 16px;
+        }
+    }
+
+    .map {
+        padding: 0 16px;
+    }
+
+    iframe {
+        width: 100%;
+        max-width: 800px;
+        height: 420px;
+    }
+
+    footer {
+        position: static;
+        width: 95%;
+        margin: 20px auto 12px;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px 14px;
+        gap: 8px;
+        border-radius: 0 0 16px 16px;
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        nav a {
+            margin: 0;
+            font-size: 13px;
+        }
+    }
+
+    #logo img {
+        width: 64px;
+    }
+
+    .inicio {
+        max-width: 100%;
+        flex-direction: column;
+        padding: 24px 16px;
+        text-align: center;
+    }
+
+    #inicio {
+        max-width: 100%;
+        width: 100%;
+
+        h3 {
+            text-align: center;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 8px;
+        }
+    }
+
+    #respiracao img {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+    }
+
+    #como-funciona {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 16px;
+        margin: 16px;
+
+        #como-funciona-titulo {
+            font-size: 26px;
+        }
+
+        ol {
+            margin-top: 20px;
+            gap: 16px;
+        }
+
+        h4 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-align: start;
+        }
+
+        span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            flex-shrink: 0;
+            font-size: 16px;
+        }
+
+        li p {
+            margin-left: 44px;
+        }
+    }
+
+    #recursos {
+        padding: 36px 16px;
+        margin: 20px 16px;
+    }
+
+    .cards div {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    iframe {
+        height: 300px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 6px;
+        position: sticky;
+        bottom: 0;
     }
 }
