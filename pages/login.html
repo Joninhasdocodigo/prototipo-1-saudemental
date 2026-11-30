@@ -10,12 +10,12 @@
 			href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap"
 			rel="stylesheet"
 		/>
-		<link rel="stylesheet" href="/assets/css/login.css" />
+		<link rel="stylesheet" href="../assets/css/login.css" />
 	</head>
 	<body>
 		<header>
 			<div id="logo">
-				<img src="/assets/images/logo_acolhe.png" alt="logo 'ACOLHE'" />
+				<img src="../assets/images/logo_acolhe.png" alt="logo 'ACOLHE'" />
 				<h2>Acolhe</h2>
 			</div>
 
@@ -28,11 +28,12 @@
 
 		<main>
 			<div class="login">
-				<form>
+				<form id="form-login">
 					<h2>Entrar</h2>
 					<div>
-						<label for="email">E-mail:</label>
+						<label for="login-email">E-mail:</label>
 						<input
+							id="login-email"
 							type="email"
 							required
 							placeholder="email@exemplo.com"
@@ -40,8 +41,9 @@
 						/>
 					</div>
 					<div>
-						<label for="">Senha:</label>
+						<label for="login-senha">Senha:</label>
 						<input
+							id="login-senha"
 							type="password"
 							placeholder="********"
 							required
@@ -54,11 +56,12 @@
 			</div>
 			<hr />
 			<div class="cadastro">
-				<form>
+				<form id="form-cadastro">
 					<h2>Cadastrar</h2>
 					<div>
-						<label for="nome">Nome:</label>
+						<label for="cad-nome">Nome:</label>
 						<input
+							id="cad-nome"
 							required
 							placeholder="Nome completo"
 							type="text"
@@ -67,8 +70,9 @@
 						/>
 					</div>
 					<div>
-						<label for="cpf">CPF:</label>
+						<label for="cad-cpf">CPF:</label>
 						<input
+							id="cad-cpf"
 							required
 							type="text"
 							maxlength="14"
@@ -78,8 +82,9 @@
 						/>
 					</div>
 					<div>
-						<label for="email">E-mail:</label>
+						<label for="cad-email">E-mail:</label>
 						<input
+							id="cad-email"
 							type="email"
 							required
 							placeholder="email@exemplo.com"
@@ -87,12 +92,13 @@
 						/>
 					</div>
 					<div>
-						<label for="">Nascimento:</label>
-						<input type="date" name="Nascimento" id="Nascimento" />
+						<label for="cad-nascimento">Nascimento:</label>
+						<input type="date" name="Nascimento" id="cad-nascimento" />
 					</div>
 					<div>
-						<label for="">Senha:</label>
+						<label for="cad-senha">Senha:</label>
 						<input
+							id="cad-senha"
 							type="password"
 							placeholder="********"
 							required
@@ -112,7 +118,7 @@
 				psicológico profissional.
 			</p>
 			<p>Em caso de emergência, ligue 188 (CVV).</p>
-			<script src="assets/js/script.js"></script>
+			<script src="../assets/js/script.js"></script>
 		</footer>
 	</body>
 </html>
