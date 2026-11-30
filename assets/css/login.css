@@ -87,6 +87,7 @@ main {
         text-align: end;
         gap: 6px;
         color: #421C81;
+        line-height: 1.5;
         div{
             margin: 4px;
         }
@@ -94,8 +95,8 @@ main {
             font-size: 20px;
         }
         input{
-            padding: 4px 20px;
-            max-width: 200px;
+            padding: 4px;
+            width: 200px;
         }
     }
 }
