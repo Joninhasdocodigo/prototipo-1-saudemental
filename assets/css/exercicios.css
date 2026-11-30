@@ -89,6 +89,13 @@ iframe{
     border-radius: 10px;
 }
 
+#videos-educativos{
+    display: flex;
+    iframe{
+        width: 300px;
+    }
+}
+
 
 footer {
     display: flex;
@@ -122,6 +129,15 @@ footer {
         height: auto;
     }
 
+    #videos-educativos{
+        display: block;
+        figure {
+                margin-top: 30px;
+            }
+        iframe{
+            width: 100%;
+        }
+        }
     iframe {
         width: 100%;
         max-width: 560px;
@@ -169,6 +185,16 @@ footer {
             padding: 16px 8px;
         }
     }
+
+        #videos-educativos {
+            display: block;
+            figure {
+                    margin-top: 30px;
+                }
+            iframe {
+                width: 100%;
+            }
+        }
 
     footer {
         flex-direction: column;
